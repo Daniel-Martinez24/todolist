@@ -1,0 +1,8 @@
+# Copia a terraform.tfvars (no lo subas con secretos) o usa -var-file.
+project_id       = "mi-proyecto-gcp"
+cdn_domain_names = ["app.ejemplo.com"]
+
+# Opcional
+# region                    = "us-central1"
+# allow_public_bucket_read  = false
+# bucket_force_destroy      = false
